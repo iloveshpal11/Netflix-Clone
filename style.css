@@ -38,6 +38,10 @@ nav{
     padding: 7px 12px;
     font-size: 16px;
 }
+.language option {
+    color: white;
+    background-color: #222;
+}
 
 .signin-btn {
     background-color: #e50914;
@@ -45,6 +49,115 @@ nav{
     border: none;
     border-radius: 4px;
     padding: 8px 16px;
+    font-size: 0.98rem;
     font-weight: 600;
     cursor: pointer;
+    transition: background-color0.3s ease;
+}
+.signin-btn:hover{
+    background-color: #c11119;
+}
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background-image: url("Assets/images/hero_BG.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.65);
+
+}
+
+.hero-content{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    transform: translateY(-15px);
+}
+.hero-content h1{
+    font-size: 4rem;
+    font-weight: 900;
+    max-width: 620px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.hero-content h3{
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 24px;
+}
+
+.hero-content p{
+    font-size: 1.1rem;
+    margin-bottom: 28px;
+    max-width: 650px;
+    line-height: 1.5;
+}
+.hero-form{
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+
+}
+.hero-form input{
+    width: 420px;
+    height: 56px;
+    padding: 0 16px;
+    font-size: 1rem;
+    color: white;
+    background: rgba(22,22,22,0.75);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 4px;
+    outline: none;
+}
+.hero-form input:focus{
+    border-color: white;
+}
+.hero-form button{
+    height: 56px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0 32px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+     transition: background-color 0.3s ease;
+}
+.hero-form button:hover{
+    background-color: #c11119;
+}
+.hero-curve{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #e50914,
+        #7b2ff7,
+        #1e3a8a
+    );
+
+    border-radius: 100% 100% 0 0;
 }
