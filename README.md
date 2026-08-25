@@ -1,3 +1,3 @@
 # Netflix Landing Page Clone
 
-Work in progress 🚧
+JS in progress 🚧
