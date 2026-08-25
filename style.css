@@ -312,16 +312,16 @@ transform .2s ease;
 
     background: #2d2d2d;
 
-    padding: 28px 24px;
+    padding: 30px 24px;
 
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 
     cursor: pointer;
 
     transition: background 0.3s ease;
 }
 .faq-item:hover{
-    background:#414141;
+    background:#3a3a3a;
 }
 .faq-item span{
     font-size: 1.5rem;
@@ -330,4 +330,20 @@ transform .2s ease;
 .faq-item i{
     font-size: 2.5rem;
     font-weight: 300;
+}
+
+.bottom-cta{
+    background:#000;
+
+    color:#fff;
+
+    padding:20px 8% 70px;
+
+    text-align:center;
+}
+
+.bottom-cta p{
+    margin-bottom:20px;
+
+    font-size:1rem;
 }
